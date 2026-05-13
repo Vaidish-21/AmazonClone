@@ -173,7 +173,7 @@ This project is open-source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [Vaidish-21](https://github.com/Vaidish-21)
 
 ---
 
